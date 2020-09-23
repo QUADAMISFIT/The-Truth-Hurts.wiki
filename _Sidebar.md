@@ -1,0 +1,1 @@
+people believe the illusion that jesus is white, your eyes can deceive you.Matthew 24:23 Then if anyone says to you [during the great tribulation], ‘Look! Here is the Christ,’ or ‘There He is,’ do not believe it.
